@@ -1,0 +1,20 @@
+{
+  "name": "bitbot_primitives",
+  "package": "bitbot-primitives",
+  "version": "1.0.0",
+  "title": "مكتبة bitbot_primitives للغة APL",
+  "description": "مكتبة agentkit للغة APL. كلمات عربية للغة APL تلف حزمة agentkit.",
+  "entry": "bitbot_primitives_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bitbot-primitives"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bitbot_primitives"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bitbot_primitives"
+}
