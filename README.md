@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bitbot_primitives للغة APL
 
 مكتبة agentkit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agentkit`.
